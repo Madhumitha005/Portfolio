@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Madhumitha S — Portfolio</title>
+  <meta name="description" content="Portfolio of Madhumitha S — Full Stack Web Developer, UI Enthusiast, and Problem Solver.">
+  <meta property="og:title" content="Madhumitha S — Portfolio">
+  <meta property="og:description" content="Explore my projects, skills, and achievements.">
+  <meta name="theme-color" content="#0f1724">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <style>
+    :root {
+      --bg:#0f1724;
+      --card:#0b1220;
+      --accent:#6ee7b7;
+      --muted:#9aa4b2;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      background: linear-gradient(180deg,#071029 0%, #071827 60%);
+      color:#e6eef6;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      overflow-x: hidden;
+    }
+    .navbar { backdrop-filter: blur(6px); background:rgba(5,10,18,.45); }
+    .hero { min-height:75vh; display:grid; place-items:center; }
+    .card-glass {
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.04);
+      box-shadow:0 8px 30px rgba(2,6,23,.6);
+      border-radius:14px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+    .card-glass:hover { transform: translateY(-5px); box-shadow:0 10px 35px rgba(2,6,23,.8); }
+    .avatar {
+      width:140px; height:140px; border-radius:18px; object-fit:cover;
+      border:3px solid rgba(255,255,255,.06);
+    }
+    .section-title { font-weight:700; color:var(--accent); margin-bottom:1rem; }
+    .skill-pill {
+      background:rgba(255,255,255,0.03);
+      border:1px solid rgba(255,255,255,0.05);
+      padding:.35rem .8rem;
+      border-radius:999px;
+      margin:.25rem;
+      font-weight:600;
+      display:inline-flex;
+      align-items:center;
+      gap:.4rem;
+      transition:0.3s;
+    }
+    .skill-pill:hover { background:var(--accent); color:#000; }
+    .project-img { height:180px; object-fit:cover; border-radius:8px; }
+    .btn-primary {
+      background:linear-gradient(90deg,#6ee7b7,#3b82f6);
+      border:none;
+      transition:transform .3s ease, box-shadow .3s ease;
+    }
+    .btn-primary:hover {
+      transform:translateY(-3px);
+      box-shadow:0 8px 20px rgba(110,231,183,0.3);
+    }
+    footer { opacity:.9; padding:2rem 0; color:var(--muted); }
+    .fade-in { opacity:0; transform:translateY(20px); transition:all .8s ease-in-out; }
+    .fade-in.visible { opacity:1; transform:translateY(0); }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark px-3 sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">MADHUMITHA S</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-10">
+          <div class="card-glass p-10">
+            <div class="d-flex gap-3 align-items-center">
+              <img src="../portfolio/assests/image.png" alt="avatar" class="avatar">
+              <div>
+                <h1 class="h3 mb-1">Hi — I'm <span style="color:var(--accent)">MADHUMITHA S</span></h1>
+                <p class="mb-0 text-light" >Full-stack web developer | UI enthusiast | Problem solver</p>
+                <div class="mt-3">
+                  <a class="btn btn-sm btn-outline-light me-2" href="#projects">View Projects</a>
+                  <a class="btn btn-sm btn-primary" href="#contact">Hire me</a>
+                </div>
+              </div>
+            </div>
+            <hr class="my-3" />
+            <p class="mb-0">I build modern, responsive web applications with clean code and delightful user experiences.</p>
+            <p class="mb-0">I focus on performance, accessibility, and maintainable architecture.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="py-5">
+    <!-- About -->
+    <section id="about" class="container mb-5 fade-in">
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-7">
+          <h3 class="section-title">About Me</h3>
+          <p>I am a computer science student and web developer who loves creating beautiful and functional websites. I specialize in front-end and back-end development and always seek to improve performance, design, and usability.</p>
+          <ul class="list-unstyled">
+            <li><strong>📍 Location:</strong> Salem, India</li>
+            <li><strong>📧 Email:</strong> <a href="mailto:madhu18082005@gmail.com">madhu18082005@gmail.com</a></li>
+            <li><strong>🎯 Open to:</strong> Internships, Full-time roles</li>
+          </ul>
+        </div>
+        <div class="col-lg-5 d-flex">
+          <div class="card-glass p-3 w-100">
+            <h6 class="mb-2">Quick Facts</h6>
+            <ul class="list-unstyled mb-0">
+              <li>🎓 4th Year CSE Student</li>
+              <li>💻 Passionate Web Developer</li>
+              <li>🚀 Built 3+ Mini Projects</li>
+              <li>🏆 Naan Mudhalvan Student Ambassador</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="container mb-5 fade-in">
+      <h3 class="section-title mb-3">Projects</h3>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+        <div class="col">
+          <div class="card-glass p-3 h-100 d-flex flex-column">
+            <img src="../portfolio/assests/Screenshot 2025-08-10 094340.png" class="project-img w-100" alt="Library Management System">
+            <div class="d-flex flex-column flex-grow-1 mt-3">
+              <h5 class="mt-0">Library Management System</h5>
+              <p class="small text-light mb-2">PHP | MySQL | HTML | Bootstrap</p>
+              <p class="mb-2">A web portal for admins and students to manage books, borrows, and fines with secure authentication.</p>
+              <div class="mt-auto d-flex gap-2">
+                <a class="btn btn-sm btn-outline-light" href="../portfolio/main.html" target="_blank">Live</a>
+                <a class="btn btn-sm btn-outline-secondary" href="https://github.com/Madhumitha005/Library-" target="_blank">Source</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card-glass p-3 h-100 d-flex flex-column">
+            <img src="../portfolio/assests/Screenshot 2025-08-10 095342.png" class="project-img w-100" alt="E-Commerce Website">
+            <div class="d-flex flex-column flex-grow-1 mt-3">
+              <h5 class="mt-0">E-Commerce Website</h5>
+              <p class="small text-light mb-2">HTML | CSS | JS | PHP | MySQL</p>
+              <p class="mb-2">A complete shopping platform with product listings, cart, and checkout system with user authentication.</p>
+              <div class="mt-auto d-flex gap-2">
+                <a class="btn btn-sm btn-outline-light" href="./../webproject.html/web.html" target="_blank">Live</a>
+                <a class="btn btn-sm btn-outline-secondary" href="https://github.com/Madhumitha005/web" target="_blank">Source</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card-glass p-3 h-100 d-flex flex-column">
+            <img src="../portfolio/assests/Screenshot 2025-08-10 092809.png" class="project-img w-100" alt="WebVerse Project">
+            <div class="d-flex flex-column flex-grow-1 mt-3">
+              <h5 class="mt-0">WebVerse Tutorial App</h5>
+              <p class="small text-light mb-2">HTML | CSS | JavaScript</p>
+              <p class="mb-2">An educational web app that helps beginners learn the basics of web development interactively.</p>
+              <div class="mt-auto d-flex gap-2">
+                <a class="btn btn-sm btn-outline-light" href="../webverse/index.html" target="_blank">Live</a>
+                <a class="btn btn-sm btn-outline-secondary" href="https://github.com/Madhumitha005/WebVerse" target="_blank">Source</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="container mb-5 fade-in">
+      <h3 class="section-title mb-3">Skills & Tools</h3>
+      <div class="d-flex flex-wrap">
+        <span class="skill-pill"><i class="devicon-html5-plain colored"></i> HTML</span>
+        <span class="skill-pill"><i class="devicon-css3-plain colored"></i> CSS</span>
+        <span class="skill-pill"><i class="devicon-bootstrap-plain colored"></i> Bootstrap</span>
+        <span class="skill-pill"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+        <span class="skill-pill"><i class="devicon-python-plain colored"></i> Python</span>
+        <span class="skill-pill"><i class="devicon-java-plain colored"></i> Java</span>
+        <span class="skill-pill"><i class="devicon-php-plain colored"></i> PHP</span>
+        <span class="skill-pill"><i class="devicon-mysql-plain colored"></i> MySQL</span>
+        <span class="skill-pill"><i class="devicon-github-original colored"></i> GitHub</span>
+        <span class="skill-pill"><i class="devicon-figma-plain colored"></i> Figma</span>
+        <span class="skill-pill"><i class="devicon-canva-original colored"></i> Canva</span>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container mb-5 fade-in">
+      <h3 class="section-title mb-3">Contact</h3>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="card-glass p-4">
+            <h6 class="mb-3">Send me a message</h6>
+            <form id="contactForm">
+              <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" id="name" name="name" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" name="_replyto" class="form-control" required>
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" rows="4" class="form-control" required></textarea>
+              </div>
+              <div class="d-flex gap-2">
+                <button class="btn btn-primary" type="submit">Send Message</button>
+                <a class="btn btn-outline-light" href="resume.pdf" download="MadhumithaS-Resume.pdf">Download CV</a>
+              </div>
+              <p id="statusMessage" class="mt-3"></p>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card-glass p-4 h-100">
+            <h6 class="mb-3">Get in touch</h6>
+            <p class="mb-2">📧 <a href="mailto:madhu18082005@gmail.com">madhu18082005@gmail.com</a></p>
+            <p class="mb-2">📞 <a href="tel:+919514954142">+91 9514954142</a></p>
+            <p class="mb-0">🌐 Connect with me:</p>
+            <div class="mt-2">
+              <a href="https://github.com/Madhumitha005" target="_blank">GitHub</a> /
+              <a href="https://www.linkedin.com/in/madhumitha-s-648503257" target="_blank">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center">
+    <div class="container">
+      © <span id="year"></span> Madhumitha S. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Fade-in animation on scroll
+    const fadeEls = document.querySelectorAll('.fade-in');
+    window.addEventListener('scroll', () => {
+      fadeEls.forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight - 100) {
+          el.classList.add('visible');
+        }
+      });
+    });
+
+    // Contact form
+    document.getElementById('contactForm').addEventListener('submit', async e => {
+      e.preventDefault();
+      const form = e.target;
+      const status = document.getElementById('statusMessage');
+      status.textContent = "Sending...";
+      const data = {
+        name: form.name.value,
+        _replyto: form.email.value,
+        message: form.message.value
+      };
+      try {
+        const response = await fetch("https://formspree.io/f/xgvzrydy", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify(data)
+        });
+        if (response.ok) {
+          status.textContent = "✅ Message sent successfully!";
+          status.className = "text-success mt-3";
+          form.reset();
+        } else {
+          status.textContent = "❌ Failed to send message.";
+          status.className = "text-danger mt-3";
+        }
+      } catch {
+        status.textContent = "⚠️ Network error, please try again later.";
+        status.className = "text-danger mt-3";
+      }
+    });
+  </script>
+</body>
+</html>
